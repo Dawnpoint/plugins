@@ -9,7 +9,7 @@
     {
       "name": "dawnpoint",
       "source": "./plugins/dawnpoint",
-      "description": "Explain energy bills, explore Energy Scan and Fleet, and review only the homes you approve in Dawnpoint."
+      "description": "Explain energy bills, explore the Home journal and Fleet, and review only the homes you approve in Dawnpoint."
     }
   ]
 }

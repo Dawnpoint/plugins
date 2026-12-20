@@ -7,7 +7,7 @@ description: Help Brand and Rollup staff find Sites and Leads in Dawnpoint Fleet
 
 For general questions, explain Fleet without asking for sign-in, addresses, customer names or bills. Send existing staff to https://fleet.dawnpoint.ai/ to open their business workspace. New businesses can start at https://dawnpoint.ai/business.
 
-Use Sites for the portfolio and Leads for owner follow-up. Look for a recent owner interaction in the timeline. Site highlights come from Energy Scan or Energy Scan Live. A highlight alone does not establish owner interest or permission to contact anyone. Do not reproduce third-party property data.
+Use Sites for the portfolio and Leads for owner follow-up. Look for a recent owner interaction in the timeline. Site highlights come from a home's bills or its connected devices. A highlight alone does not establish owner interest or permission to contact anyone. Do not reproduce third-party property data.
 
 If asked to show a section in the open Fleet example, use `show_fleet_module` only if the browser offers it. It scrolls within the current view. Confirm the section only when `shown` is true. The example cannot verify actual Sites, Leads or visits. No connection is needed to scroll.
 
