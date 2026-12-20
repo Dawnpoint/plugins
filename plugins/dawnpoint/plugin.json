@@ -66,10 +66,10 @@
         "expected_behavior": "Lists the approved test home, then summarizes its dated facts, conflicts and missing information, citing dates and keeping unknowns as unknowns."
             },
             {
-              "description": "Show the home's bills on the bill card",
+              "description": "Show the home's bills in the Dawnpoint view",
               "prompt": "Show my electric and gas bills.",
               "tools_triggered": "list_connected_sites, open_energy_care",
-              "expected_behavior": "Opens the read-only bill card for the test home with electricity and gas kept separate by billing period. On a text-only surface it summarizes the same periods in text."
+              "expected_behavior": "Opens the read-only Dawnpoint view for the test home at its Bill stats, with electricity and gas kept separate by billing period. On a text-only surface it summarizes the same periods in text."
             },
             {
               "description": "Answer a bill question from the kept bills",
@@ -106,7 +106,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "First directory release: read approved homes, their Site Profiles and kept bills, open the bill card, and prepare home answer changes that the homeowner approves in Dawnpoint."
+        "release_notes": "First directory release: read approved homes, their Site Profiles and kept bills, open the Dawnpoint view of a home, and prepare home answer changes that the homeowner approves in Dawnpoint."
       }
     }
   }
