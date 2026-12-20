@@ -13,6 +13,10 @@ If asked to show a section in the open Fleet example, use `show_fleet_module` on
 
 Fleet records, leads and owner interactions stay in the workspace. Never use a homeowner connection for a customer. For private reads, stop unless the current server instructions explicitly identify an approved business workspace and `tools/list` offers the requested business read. A job title, email domain or shared skill grants no access. Workspace administration grants no platform administrator authority. Keep privacy and copyright review in Admin Fleet only.
 
+## Site research
+
+For what Dawnpoint's research holds about one approved Site, use `read_site_research({ siteId })` only if offered. Require `audience: business`. It returns the Site's open Signals as Fleet shows them and the utility's public facts with their pages and dates. A Signal is a finding to review, never a Lead, a booking or permission to contact the homeowner. The homeowner's bills and their own review are not shared. It starts no research; checks run on Dawnpoint's own schedule.
+
 ## Home Screen widget or compact status card
 
 Only on request, use `read_fleet_signal_snapshot` with no arguments if offered. Require `audience: business`. Show open Signals, affected Sites and selected Sites, scoped to the current approved selection. Use `lastSignalSeenOn` for the last observation and `asOf` for the read time. Keep identities, addresses and IDs off the card. These counts establish neither owner interest nor permission to contact anyone. Never report them as Leads, bookings or workspace totals.
