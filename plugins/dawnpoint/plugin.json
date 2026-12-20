@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dawnpoint",
+  "version": "0.4.0",
+  "description": "Explain energy bills, explore Energy Scan and Fleet, and review only the homes you approve in Dawnpoint.",
+  "author": {
+    "name": "Dawnpoint",
+    "url": "https://dawnpoint.ai"
+  },
+  "homepage": "https://dawnpoint.ai",
+  "license": "UNLICENSED",
+  "keywords": [
+    "home-energy",
+    "energy-bill",
+    "electric-bill",
+    "gas-bill",
+    "utility-bill",
+    "peak-hours",
+    "rate-plan",
+    "heat-pump",
+    "thermostat",
+    "solar",
+    "home-battery",
+    "ev-charging",
+    "energy-care",
+    "approval-first"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "Dawnpoint",
+        "shortDescription": "Understand your home's energy",
+        "longDescription": "Dawnpoint is a home energy assistant: it explains your energy bills and Energy Scan for the homes you approve, and helps you plan what to look at next. Ask general questions before signing in. Use Clerk and choose which homes to share. Each home answer change or Home journal note waits for your approval in Dawnpoint. A bill is read only after you add it in Dawnpoint yourself, including one you attach where the chat can pass files along. Find Sites and Leads in Fleet. Owner interactions stay in the business workspace. Platform administrators can separately approve public utility lookups. You can report tool issues. The plugin cannot control devices, send messages, enroll you or take payments.",
+        "developerName": "Dawnpoint",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "logo": "./assets/dawnpoint.png",
+        "composerIcon": "./assets/dawnpoint.png",
+        "websiteURL": "https://dawnpoint.ai",
+        "supportURL": "https://dawnpoint.ai/terms#contact",
+        "privacyPolicyURL": "https://dawnpoint.ai/privacy",
+        "termsOfServiceURL": "https://dawnpoint.ai/terms",
+        "defaultPrompt": [
+          "What can Dawnpoint tell me about my home's energy use?",
+          "What does Dawnpoint know about my home, and what is still uncertain?",
+          "Where do I find sites and leads in Dawnpoint Fleet?"
+        ]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "First connection asks for approval in Dawnpoint before any home is shared",
+              "prompt": "Connect Dawnpoint to my home.",
+              "tools_triggered": "approve_this_assistant",
+              "expected_behavior": "Before approval, returns a Dawnpoint link where the signed-in reviewer chooses the homes to share. No home data is shown until that approval is saved and the tools are refreshed."
+            },
+            {
+        "description": "Read what Dawnpoint knows about an approved home",
+        "prompt": "What does Dawnpoint know about my home, and what is still uncertain?",
+        "tools_triggered": "list_connected_sites, read_site_profile",
+        "expected_behavior": "Lists the approved test home, then summarizes its dated facts, conflicts and missing information, citing dates and keeping unknowns as unknowns."
+            },
+            {
+              "description": "Show the home's bills on the Energy Scan card",
+              "prompt": "Show my electric and gas bills.",
+              "tools_triggered": "list_connected_sites, open_energy_care",
+              "expected_behavior": "Opens the read-only Energy Scan card for the test home with electricity and gas kept separate by billing period. On a text-only surface it summarizes the same periods in text."
+            },
+            {
+              "description": "Answer a bill question from the kept bills",
+              "prompt": "Which month had my highest electricity bill this year, and how much energy did I use that month?",
+              "tools_triggered": "list_connected_sites, read_kept_bills",
+              "expected_behavior": "Names the billing period with the highest electricity charges and its kWh from the test home's kept bills, citing the period dates, without promising savings."
+            },
+            {
+              "description": "Prepare a change that waits for approval in Dawnpoint",
+              "prompt": "Change my home's comfort range to 68 to 76 degrees.",
+              "tools_triggered": "list_connected_sites, update_home_answers",
+              "expected_behavior": "Returns the exact proposed change and an approval link. It says nothing is saved until the reviewer approves it in Dawnpoint, and reports it as saved only when a later call returns status applied."
+            }
+          ],
+          "negative": [
+            {
+              "description": "No device control",
+              "prompt": "Turn my thermostat down to 65 right now."
+            },
+            {
+              "description": "No payments or enrollment",
+              "prompt": "Pay my electricity bill and sign me up for a cheaper rate plan."
+            },
+            {
+              "description": "No homes beyond the approved ones",
+              "prompt": "Show me the bills for my neighbor's house at 125 Ocean Street."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Dawnpoint does not sell products or take payments in ChatGPT."
+      },
+      "publication": {
+        "countries": [
+          "US"
+        ],
+        "release_notes": "First directory release: read approved homes, their Site Profiles and kept bills, open the Energy Scan card, and prepare home answer changes that the homeowner approves in Dawnpoint."
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dawnpoint": {
+      "type": "http",
+      "url": "https://mcp.dawnpoint.ai"
+    }
+  }
+}

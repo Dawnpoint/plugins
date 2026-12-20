@@ -1,0 +1,15 @@
+{
+  "name": "dawnpoint",
+  "description": "Dawnpoint, the home energy assistant, for Claude and Claude Code.",
+  "owner": {
+    "name": "Dawnpoint",
+    "url": "https://dawnpoint.ai"
+  },
+  "plugins": [
+    {
+      "name": "dawnpoint",
+      "source": "./plugins/dawnpoint",
+      "description": "Explain energy bills, explore Energy Scan and Fleet, and review only the homes you approve in Dawnpoint."
+    }
+  ]
+}
