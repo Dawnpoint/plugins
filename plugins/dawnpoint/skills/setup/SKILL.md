@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Explain bills, Energy Scan and Fleet before sign-in. Guide a requested connection through Clerk and check whether the approved tools cover a home, a Brand or Rollup workspace, or platform administration.
+description: Explain bills, the Home journal and Fleet before sign-in. Guide a requested connection through Clerk and check whether the approved tools cover a home, a Brand or Rollup workspace, or platform administration.
 ---
 
 # Set up Dawnpoint
@@ -54,7 +54,7 @@ When asked for setup help, give only the steps for the current host. Name the co
 
 If the person requested a Home Screen widget or compact status card, follow the home skill's snapshot instructions and stop there. Keep labels and addresses off the card.
 
-For an inline Energy Scan view, call `open_energy_care` with the returned `siteId`. It returns the audience, sites, profile and boundaries. When no home is selected, `profile` is null. If the host cannot render MCP Apps, give a short text summary of the same approved result without a second read. If only `read_site_profile` is offered, use it with the approved ID. Stop on denial.
+For an inline bill view, call `open_energy_care` with the returned `siteId`. It returns the audience, sites, profile and boundaries. When no home is selected, `profile` is null. If the host cannot render MCP Apps, give a short text summary of the same approved result without a second read. If only `read_site_profile` is offered, use it with the approved ID. Stop on denial.
 
 Confirm access only after a successful authorized read. Name the home, give one useful source-dated finding and one relevant uncertainty. Do not infer a care provider or sponsor from an assigned Brand. Only prepare a requested home answer change or Home journal note if offered. The homeowner must approve the exact change or note in Dawnpoint. Never contact anyone, enroll, charge or control equipment. Revoking sharing in assistant settings stops future reads. Information already shared may remain in the host.
 

@@ -8,7 +8,7 @@ Use the instructions for your assistant below. The server address is `https://mc
 
 Choose the purpose of this connection before approving it.
 
-- **Homeowner** — Choose the homes you want to share. Energy Scan can show evidence for those homes only.
+- **Homeowner** — Choose the homes you want to share. Dawnpoint can show evidence for those homes only.
 - **Brand or Rollup** — Use [Fleet](https://fleet.dawnpoint.ai/) for Sites and Leads. A business sign-in alone cannot share customer data. Only an explicitly enabled business connection with workspace approval can read selected Site Profiles.
 - **Platform administrator** — Choose **Utility database** if offered for public utility and service area lookups. This approval gives no access to private homes. Review privacy and copyright requests in Admin Fleet only.
 
@@ -41,7 +41,7 @@ These summaries require the corresponding tool on your approved connection. Bill
 
 ## Check a homeowner connection
 
-Ask “Show my electric and gas bills.” Hosts with MCP Apps can load the same Energy Scan card directly from Dawnpoint. Select a bar to inspect the dates, then switch between cost and usage. On a text-only host, ask for a summary by fuel and billing period. Each connection still needs its own approval.
+Ask “Show my electric and gas bills.” Hosts with MCP Apps can load the same bill card directly from Dawnpoint. Select a bar to inspect the dates, then switch between cost and usage. On a text-only host, ask for a summary by fuel and billing period. Each connection still needs its own approval.
 
 Ask the assistant to show the homes you approved. If prompted, follow its Dawnpoint link and select the homes you want to share. Return to the conversation and refresh the tools. If you still see only setup options, check the app and selected homes in [Personal assistants](https://fleet.dawnpoint.ai/settings/assistants). A successful read confirms access. If a chart cannot open, ask for a text summary instead.
 

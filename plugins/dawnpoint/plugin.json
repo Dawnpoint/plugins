@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dawnpoint",
   "version": "0.4.0",
-  "description": "Explain energy bills, explore Energy Scan and Fleet, and review only the homes you approve in Dawnpoint.",
+  "description": "Explain energy bills, explore the Home journal and Fleet, and review only the homes you approve in Dawnpoint.",
   "author": {
     "name": "Dawnpoint",
     "url": "https://dawnpoint.ai"
@@ -31,7 +31,7 @@
       "interface": {
         "displayName": "Dawnpoint",
         "shortDescription": "Understand your home's energy",
-        "longDescription": "Dawnpoint is a home energy assistant: it explains your energy bills and Energy Scan for the homes you approve, and helps you plan what to look at next. Ask general questions before signing in. Use Clerk and choose which homes to share. Each home answer change or Home journal note waits for your approval in Dawnpoint. A bill is read only after you add it in Dawnpoint yourself, including one you attach where the chat can pass files along. Find Sites and Leads in Fleet. Owner interactions stay in the business workspace. Platform administrators can separately approve public utility lookups. You can report tool issues. The plugin cannot control devices, send messages, enroll you or take payments.",
+        "longDescription": "Dawnpoint is a home energy assistant: it explains your energy bills and Home journal for the homes you approve, and helps you plan what to look at next. Ask general questions before signing in. Use Clerk and choose which homes to share. Each home answer change or Home journal note waits for your approval in Dawnpoint. A bill is read only after you add it in Dawnpoint yourself, including one you attach where the chat can pass files along. Find Sites and Leads in Fleet. Owner interactions stay in the business workspace. Platform administrators can separately approve public utility lookups. You can report tool issues. The plugin cannot control devices, send messages, enroll you or take payments.",
         "developerName": "Dawnpoint",
         "category": "Productivity",
         "capabilities": [
@@ -66,10 +66,10 @@
         "expected_behavior": "Lists the approved test home, then summarizes its dated facts, conflicts and missing information, citing dates and keeping unknowns as unknowns."
             },
             {
-              "description": "Show the home's bills on the Energy Scan card",
+              "description": "Show the home's bills on the bill card",
               "prompt": "Show my electric and gas bills.",
               "tools_triggered": "list_connected_sites, open_energy_care",
-              "expected_behavior": "Opens the read-only Energy Scan card for the test home with electricity and gas kept separate by billing period. On a text-only surface it summarizes the same periods in text."
+              "expected_behavior": "Opens the read-only bill card for the test home with electricity and gas kept separate by billing period. On a text-only surface it summarizes the same periods in text."
             },
             {
               "description": "Answer a bill question from the kept bills",
@@ -106,7 +106,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "First directory release: read approved homes, their Site Profiles and kept bills, open the Energy Scan card, and prepare home answer changes that the homeowner approves in Dawnpoint."
+        "release_notes": "First directory release: read approved homes, their Site Profiles and kept bills, open the bill card, and prepare home answer changes that the homeowner approves in Dawnpoint."
       }
     }
   }
