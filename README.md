@@ -13,3 +13,7 @@ Dawnpoint is a home energy assistant. The plugin in [`plugins/dawnpoint`](plugin
 [dawnpoint.ai](https://dawnpoint.ai) · [Terms](https://dawnpoint.ai/terms) · [Privacy](https://dawnpoint.ai/privacy)
 
 This repository is published from Dawnpoint's private source and updated with each plugin release. Issues are welcome; pull requests are read but not merged here.
+
+## License
+
+[Apache-2.0](LICENSE). The license covers the manifests and skill text in this repository; the Dawnpoint service has its own [Terms](https://dawnpoint.ai/terms).
