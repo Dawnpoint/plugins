@@ -15,6 +15,8 @@ Fleet records, leads and owner interactions stay in the workspace. Never use a h
 
 ## Site journal and Leads
 
+For what needs attention across the workspace, use `list_site_signals()` only if offered. It returns the open Signals across the approved Sites, newest first, each with the facts behind it and a link that opens that Site in Fleet. A Signal is a finding to review, never a Lead, a booking or permission to contact the homeowner.
+
 For what waits on the team at one approved Site, use `read_site_timeline({ siteId })` only if offered. It returns contact requests and booking link clicks with their dates, as Fleet's Site journal shows them. A booking link click is interest, never a confirmed visit. For the requests the workspace claimed, use `read_leads()` only if offered. It returns the work asked about, the dates and whether the visit link went out. Neither returns who asked, their contact details or their words: open the Fleet link in the result to follow up. Nothing is claimed, sent or changed.
 
 ## Site research
