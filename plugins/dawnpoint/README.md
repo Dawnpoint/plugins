@@ -60,3 +60,7 @@ In ChatGPT you can also attach the bill, as its PDF or a photo of it, and ask to
 Changes to your home answers, and notes for your Home journal, require your approval in Dawnpoint. So does a bill you attach in a chat that can pass files along: it is read only after you add it in Dawnpoint yourself. Otherwise a bill is added in Dawnpoint or emailed from your own account address. The plugin cannot control devices or contact anyone. Customer workflows stay in the [Fleet workspace](https://fleet.dawnpoint.ai/). A homeowner approval grants no customer access. Separately administered partner integrations have their own delegated permissions and are outside this package.
 
 [Dawnpoint privacy policy](https://dawnpoint.ai/privacy) · [Terms](https://dawnpoint.ai/terms)
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE). The license covers this plugin's manifests and skill text; the Dawnpoint service it connects to has its own terms at https://dawnpoint.ai.
